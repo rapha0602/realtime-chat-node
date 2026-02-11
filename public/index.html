@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Real-time Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login">
+    <input id="nickname" placeholder="Seu nickname">
+    <button onclick="join()">Entrar</button>
+  </div>
+
+  <div class="chat hidden">
+    <div id="messages" class="messages"></div>
+    <div class="input">
+      <input id="text" placeholder="Digite sua mensagem">
+      <button onclick="send()">Enviar</button>
+    </div>
+    <div class="users">
+      <h3>Online</h3>
+      <ul id="users"></ul>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

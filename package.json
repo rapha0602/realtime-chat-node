@@ -1,0 +1,17 @@
+{
+  "name": "realtime-chat-node",
+  "version": "1.0.0",
+  "description": "Real-time chat with Node.js and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,5 @@
+body { font-family: Arial; background: #111; color: white; }
+.hidden { display: none; }
+.messages { height: 300px; overflow-y: auto; border: 1px solid #333; padding: 10px; }
+.input { margin-top: 10px; }
+.users { margin-top: 20px; }
